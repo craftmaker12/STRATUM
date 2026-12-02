@@ -1,0 +1,6 @@
+{
+  "name": "STRATUM",
+  "description": "A sunlit 2.5D perspective platformer set across ancient clockwork sky-citadels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
