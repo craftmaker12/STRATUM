@@ -48,12 +48,12 @@ jobs:
       - name: Install dependencies and build web app
         working-directory: ${{ steps.find_app.outputs.app_dir }}
         run: |
-          npm install
+          npm install --legacy-peer-deps
           npm run build
 
       - name: Install Capacitor Android
         working-directory: ${{ steps.find_app.outputs.app_dir }}
-        run: npm install --no-save @capacitor/core@^7.0.0 @capacitor/cli@^7.0.0 @capacitor/android@^7.0.0
+        run: npm install --legacy-peer-deps --no-save @capacitor/core@^7.0.0 @capacitor/cli@^7.0.0 @capacitor/android@^7.0.0
 
       - name: Add and sync Android project
         working-directory: ${{ steps.find_app.outputs.app_dir }}
